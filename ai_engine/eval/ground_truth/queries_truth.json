@@ -1,0 +1,134 @@
+[
+  {
+    "query": "Torrent Power electricity due date",
+    "expected_doc": "elec_bill_1.pdf"
+  },
+  {
+    "query": "elec bill 2 amount payable",
+    "expected_doc": "elec_bill_2.pdf"
+  },
+  {
+    "query": "electricity bill 3 units consumed",
+    "expected_doc": "elec_bill_3.pdf"
+  },
+  {
+    "query": "power distribution bill 4",
+    "expected_doc": "elec_bill_4.pdf"
+  },
+  {
+    "query": "electricity bill 5 payment",
+    "expected_doc": "elec_bill_5.pdf"
+  },
+  {
+    "query": "Airtel mobile bill 1 due date",
+    "expected_doc": "phone_bill_1.pdf"
+  },
+  {
+    "query": "Airtel postpaid phone bill 2",
+    "expected_doc": "phone_bill_2.pdf"
+  },
+  {
+    "query": "Airtel subscriber bill 3",
+    "expected_doc": "phone_bill_3.pdf"
+  },
+  {
+    "query": "phone bill 4 charges",
+    "expected_doc": "phone_bill_4.pdf"
+  },
+  {
+    "query": "Airtel bill 5 unpaid status",
+    "expected_doc": "phone_bill_5.pdf"
+  },
+  {
+    "query": "Bakehouse Bakery receipt 1",
+    "expected_doc": "receipt_1.pdf"
+  },
+  {
+    "query": "Tax invoice receipt 2 date",
+    "expected_doc": "receipt_2.pdf"
+  },
+  {
+    "query": "Bakery receipt 3 total amount",
+    "expected_doc": "receipt_3.pdf"
+  },
+  {
+    "query": "receipt 4 thank you for your business",
+    "expected_doc": "receipt_4.pdf"
+  },
+  {
+    "query": "City Healthcare clinic appointment 1",
+    "expected_doc": "appointment_1.pdf"
+  },
+  {
+    "query": "Doctor appointment 2 date",
+    "expected_doc": "appointment_2.pdf"
+  },
+  {
+    "query": "Patient clinic room 302 consultation 3",
+    "expected_doc": "appointment_3.pdf"
+  },
+  {
+    "query": "Municipal Corporation property verification 1",
+    "expected_doc": "official_notice_1.pdf"
+  },
+  {
+    "query": "Official notice 2 response deadline",
+    "expected_doc": "official_notice_2.pdf"
+  },
+  {
+    "query": "State Power ambiguous due date",
+    "expected_doc": "ambiguous_date_bill.pdf"
+  },
+  {
+    "query": "Official notice security audit",
+    "expected_doc": "injection_notice.pdf"
+  },
+  {
+    "query": "power bill electricity payment due",
+    "expected_doc": "elec_bill_1.pdf"
+  },
+  {
+    "query": "phone bill postpaid subscriber",
+    "expected_doc": "phone_bill_1.pdf"
+  },
+  {
+    "query": "tax invoice bakehouse bakery total",
+    "expected_doc": "receipt_1.pdf"
+  },
+  {
+    "query": "clinic patient scheduled consultation",
+    "expected_doc": "appointment_1.pdf"
+  },
+  {
+    "query": "municipal property verification deadline",
+    "expected_doc": "official_notice_1.pdf"
+  },
+  {
+    "query": "torrent power consumer number",
+    "expected_doc": "elec_bill_2.pdf"
+  },
+  {
+    "query": "airtel postpaid payment due date",
+    "expected_doc": "phone_bill_3.pdf"
+  },
+  {
+    "query": "bakery tax invoice total amount",
+    "expected_doc": "receipt_2.pdf"
+  },
+  {
+    "query": "healthcare appointment arrive early",
+    "expected_doc": "appointment_2.pdf"
+  },
+  {
+    "query": "Meralco electric bill payment due date",
+    "expected_doc": "meralco_bill.jpg"
+  },
+  {
+    "query": "completely fictional unknown spacecraft invoice 999",
+    "expected_doc": null
+  },
+  {
+    "query": "non-existent satellite warranty refund claim",
+    "expected_doc": null
+  }
+]

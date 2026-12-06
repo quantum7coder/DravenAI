@@ -1,0 +1,10 @@
+# ai_engine/requirements-ai.txt - install after confirming available RAM
+# Install a CPU PyTorch build FIRST (https://pytorch.org), then the rest.
+PyMuPDF>=1.24,<2
+Pillow>=10,<13
+easyocr>=1.7,<2
+sentence-transformers>=3,<7
+numpy>=1.26,<3
+# Optional semantic search helpers (only if chosen):
+pgvector>=0.3,<1
+faiss-cpu>=1.8,<2

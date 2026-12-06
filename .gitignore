@@ -1,0 +1,13 @@
+.env
+node_modules/
+__pycache__/
+.venv/
+storage/documents/*
+!storage/documents/.gitkeep
+ai_engine/faiss_store/*
+!ai_engine/faiss_store/.gitkeep
+ai_engine/eval/dataset/*
+!ai_engine/eval/dataset/.gitkeep
+*.pdf
+
+dist/

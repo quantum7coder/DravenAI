@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spill What’s on your mind</title>
+
+  <!-- Swap this font for the exact one used in your Figma file -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="src/styles/style.css" />
+</head>
+<body>
+  <main class="app" id="app">
+
+    <!-- Title + vampire -->
+    <section class="hero" id="hero">
+      <h1 class="title">Spill What’s on your mind !!</h1>
+
+      <div class="stage">
+        <div class="float">
+          <div class="tilt" id="tilt">
+            <!-- Press (click / tap / Enter) to make him flap his wings -->
+            <div class="vamp" id="vamp" role="button" tabindex="0"
+                 aria-label="Vampire boy. Press to make him flap his wings">
+              <img class="part wing wing-l" src="public/vampire.png" alt="" aria-hidden="true" draggable="false" />
+              <img class="part wing wing-r" src="public/vampire.png" alt="" aria-hidden="true" draggable="false" />
+              <img class="part body"        src="public/vampire.png" alt="" draggable="false" />
+            </div>
+          </div>
+        </div>
+        <div class="shadow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Conversation -->
+    <section class="messages" id="messages" aria-live="polite" aria-label="Conversation"></section>
+
+    <!-- Type box -->
+    <form class="composer" id="composer" autocomplete="off">
+      <label class="sr-only" for="input">Type your message</label>
+      <textarea id="input" rows="1" placeholder="type..." maxlength="4000"></textarea>
+    </form>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+  <script type="module" src="src/app/app.js"></script>
+</body>
+</html>

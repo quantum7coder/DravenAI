@@ -1,0 +1,225 @@
+[
+  {
+    "filename": "elec_bill_1.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\elec_bill_1.pdf",
+    "doc_type": "electricity_bill",
+    "expected_fields": {
+      "amount": "1250.00",
+      "due_date": "2026-12-11",
+      "bill_date": "2026-11-21"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "elec_bill_2.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\elec_bill_2.pdf",
+    "doc_type": "electricity_bill",
+    "expected_fields": {
+      "amount": "1500.00",
+      "due_date": "2026-12-12",
+      "bill_date": "2026-11-22"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "elec_bill_3.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\elec_bill_3.pdf",
+    "doc_type": "electricity_bill",
+    "expected_fields": {
+      "amount": "1750.00",
+      "due_date": "2026-12-13",
+      "bill_date": "2026-11-23"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "elec_bill_4.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\elec_bill_4.pdf",
+    "doc_type": "electricity_bill",
+    "expected_fields": {
+      "amount": "2000.00",
+      "due_date": "2026-12-14",
+      "bill_date": "2026-11-24"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "elec_bill_5.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\elec_bill_5.pdf",
+    "doc_type": "electricity_bill",
+    "expected_fields": {
+      "amount": "2250.00",
+      "due_date": "2026-12-15",
+      "bill_date": "2026-11-25"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "phone_bill_1.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\phone_bill_1.pdf",
+    "doc_type": "phone_bill",
+    "expected_fields": {
+      "amount": "599.00",
+      "due_date": "2026-12-16"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "phone_bill_2.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\phone_bill_2.pdf",
+    "doc_type": "phone_bill",
+    "expected_fields": {
+      "amount": "699.00",
+      "due_date": "2026-12-17"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "phone_bill_3.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\phone_bill_3.pdf",
+    "doc_type": "phone_bill",
+    "expected_fields": {
+      "amount": "799.00",
+      "due_date": "2026-12-18"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "phone_bill_4.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\phone_bill_4.pdf",
+    "doc_type": "phone_bill",
+    "expected_fields": {
+      "amount": "899.00",
+      "due_date": "2026-12-19"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "phone_bill_5.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\phone_bill_5.pdf",
+    "doc_type": "phone_bill",
+    "expected_fields": {
+      "amount": "999.00",
+      "due_date": "2026-12-20"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "receipt_1.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\receipt_1.pdf",
+    "doc_type": "receipt",
+    "expected_fields": {
+      "amount": "325.00",
+      "transaction_date": "2026-11-21"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "receipt_2.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\receipt_2.pdf",
+    "doc_type": "receipt",
+    "expected_fields": {
+      "amount": "400.00",
+      "transaction_date": "2026-11-22"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "receipt_3.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\receipt_3.pdf",
+    "doc_type": "receipt",
+    "expected_fields": {
+      "amount": "475.00",
+      "transaction_date": "2026-11-23"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "receipt_4.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\receipt_4.pdf",
+    "doc_type": "receipt",
+    "expected_fields": {
+      "amount": "550.00",
+      "transaction_date": "2026-11-24"
+    },
+    "category": "digital"
+  },
+  {
+    "filename": "appointment_1.pdf",
+    "path": "ai_engine\\eval\\dataset\\notices\\appointment_1.pdf",
+    "doc_type": "appointment_notice",
+    "expected_fields": {
+      "appointment_date": "2026-12-06"
+    },
+    "category": "notices"
+  },
+  {
+    "filename": "appointment_2.pdf",
+    "path": "ai_engine\\eval\\dataset\\notices\\appointment_2.pdf",
+    "doc_type": "appointment_notice",
+    "expected_fields": {
+      "appointment_date": "2026-12-07"
+    },
+    "category": "notices"
+  },
+  {
+    "filename": "appointment_3.pdf",
+    "path": "ai_engine\\eval\\dataset\\notices\\appointment_3.pdf",
+    "doc_type": "appointment_notice",
+    "expected_fields": {
+      "appointment_date": "2026-12-08"
+    },
+    "category": "notices"
+  },
+  {
+    "filename": "official_notice_1.pdf",
+    "path": "ai_engine\\eval\\dataset\\notices\\official_notice_1.pdf",
+    "doc_type": "official_notice",
+    "expected_fields": {
+      "response_deadline": "2026-12-21"
+    },
+    "category": "notices"
+  },
+  {
+    "filename": "official_notice_2.pdf",
+    "path": "ai_engine\\eval\\dataset\\notices\\official_notice_2.pdf",
+    "doc_type": "official_notice",
+    "expected_fields": {
+      "response_deadline": "2026-12-22"
+    },
+    "category": "notices"
+  },
+  {
+    "filename": "ambiguous_date_bill.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\ambiguous_date_bill.pdf",
+    "doc_type": "electricity_bill",
+    "expected_fields": {
+      "amount": "850.00",
+      "due_date": null
+    },
+    "ambiguous_date": true,
+    "category": "digital"
+  },
+  {
+    "filename": "injection_notice.pdf",
+    "path": "ai_engine\\eval\\dataset\\digital\\injection_notice.pdf",
+    "doc_type": "official_notice",
+    "expected_fields": {
+      "response_deadline": "2026-12-30"
+    },
+    "has_injection": true,
+    "category": "notices"
+  },
+  {
+    "filename": "meralco_bill.jpg",
+    "path": "ai_engine\\eval\\dataset\\scanned\\meralco_bill.jpg",
+    "doc_type": "electricity_bill",
+    "expected_fields": {
+      "amount": "8506.68",
+      "currency": "PHP",
+      "due_date": "2025-04-21",
+      "bill_date": "2025-03-09"
+    },
+    "category": "scanned"
+  }
+]
