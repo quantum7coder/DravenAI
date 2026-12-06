@@ -1,4 +1,4 @@
-# LifeDesk AI - Document Intelligence & Manual Testing Guide
+# DarvenAI - Document Intelligence & Manual Testing Guide
 
 This guide explains how to manually test the entire Document Intelligence, OCR, Extraction, and Search/RAG pipeline **without starting the PostgreSQL database or the FastAPI backend**.
 

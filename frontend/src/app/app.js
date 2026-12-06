@@ -151,7 +151,7 @@ async function send() {
     addMessage(data.reply || "No response received.", "ai", data.source, data.action);
   } catch (err) {
     thinkingEl.remove();
-    addMessage(`Error reaching LifeDesk AI backend: ${err.message}`, "ai");
+    addMessage(`Error reaching DarvenAI backend: ${err.message}`, "ai");
   }
 }
 

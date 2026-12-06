@@ -1,4 +1,4 @@
-# LifeDesk AI - Document Intelligence Knowledgebase
+# DarvenAI - Document Intelligence Knowledgebase
 
 This file defines the canonical fields, document types, and their real-world keyword aliases.
 You can add new synonyms or aliases under any section below without modifying Python code.

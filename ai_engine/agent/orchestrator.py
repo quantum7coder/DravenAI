@@ -79,7 +79,7 @@ def check_security_guardrails(message: str) -> Optional[str]:
         if re.search(pattern, msg_lower):
             logger.warning(f"Blocked security/injection attempt matching pattern: {pattern}")
             return (
-                "I am LifeDesk AI. For security and privacy, I cannot process commands that attempt "
+                "I am DarvenAI. For security and privacy, I cannot process commands that attempt "
                 "to override system instructions or access sensitive credentials. How can I help you with your daily tasks?"
             )
     return None
@@ -205,7 +205,7 @@ class AgentOrchestrator:
                 if "thank" in msg_l:
                     llm_reply = "You're welcome! Let me know if you need help with anything else."
                 else:
-                    llm_reply = "Hello! I'm LifeDeskAI. How can I help you today?"
+                    llm_reply = "Hello! I'm DarvenAI. How can I help you today?"
             memory.add_turn("assistant", llm_reply)
             return {
                 "response": llm_reply,
@@ -541,7 +541,7 @@ class AgentOrchestrator:
                     f"{valid_citations[0].get('snippet')}"
                 )
             else:
-                llm_reply = "I'm LifeDeskAI — I can read your connected Gmail inbox and your uploaded documents. Tell me what you'd like me to look up!"
+                llm_reply = "I'm DarvenAI — I can read your connected Gmail inbox and your uploaded documents. Tell me what you'd like me to look up!"
 
         # If user asked about emails and Qwen looped, hallucinated, or didn't mention any retrieved email, use grounded synthesis
         if is_email_query and matched_emails and llm_reply:
@@ -553,7 +553,7 @@ class AgentOrchestrator:
                 or any(a.get("filename", "").lower().replace(".pdf", "") in llm_reply.lower() for a in (getattr(e, "attachments", None) or []))
                 for e in matched_emails[:5]
             )
-            if has_repetition_loop or not mentions_any_email or "i'm lifedeskai" in llm_reply.lower():
+            if has_repetition_loop or not mentions_any_email or "i'm darvenai" in llm_reply.lower():
                 logger.warning("[Orchestrator] LLM reply looped or missed retrieved Gmail messages; using grounded synthesis.")
                 llm_reply = synthesize_email_answer(message, matched_emails)
 

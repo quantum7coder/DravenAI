@@ -30,7 +30,7 @@ router = APIRouter(prefix="/agent", tags=["agent"])
     "/chat",
     response_model=AgentChatResponse,
     status_code=status.HTTP_200_OK,
-    summary="Chat with LifeDesk AI Agent (Single Prompt)",
+    summary="Chat with DarvenAI Agent (Single Prompt)",
 )
 async def agent_chat_endpoint(
     payload: AgentChatRequest,

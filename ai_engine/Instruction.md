@@ -1,4 +1,4 @@
-# Instruction.md - LifeDesk AI | Member 3: AI / ML, OCR & Retrieval
+# Instruction.md - DarvenAI | Member 3: AI / ML, OCR & Retrieval
 
 > Paste this whole file into Antigravity as the task prompt. Work **only inside `ai_engine/`**.
 > Source of truth: `LifeDesk_AI_Member_3_AI_ML_Retrieval_SRS.pdf` (supersedes any SQLite drafts).
@@ -7,7 +7,7 @@
 
 ## 0. Your role in one paragraph
 
-You are building the **document intelligence and evidence retrieval engine** for LifeDesk AI, a local-first
+You are building the **document intelligence and evidence retrieval engine** for DarvenAI, a local-first
 personal chief-of-staff app. The central agent (owned by Member 2, backend) talks to the user and calls tools.
 Your module turns uploaded PDFs/images (bills, receipts, notices) into **validated structured data** and
 **searchable, citable chunks**. You return results; you never act on them.

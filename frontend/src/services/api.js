@@ -1,7 +1,7 @@
 const API_BASE = "http://127.0.0.1:8000/api/v1";
 
 /**
- * Send a single-prompt message to the LifeDesk AI Agent.
+ * Send a single-prompt message to the DarvenAI Agent.
  * @param {string} prompt
  * @param {string} sessionId
  * @returns {Promise<{reply: string, action: object|null, source: string|null}>}

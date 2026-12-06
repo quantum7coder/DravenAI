@@ -69,7 +69,7 @@ def create_ollama_callable(base_url: str = None, model: str = None):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="LifeDesk AI - Manual AI Engine Pipeline Tester")
+    parser = argparse.ArgumentParser(description="DarvenAI - Manual AI Engine Pipeline Tester")
     parser.add_argument(
         "--file",
         "-f",
@@ -113,7 +113,7 @@ def main():
         mime_type = "image/png"
 
     print("=" * 70)
-    print(" LIFEDESK AI - MANUAL PIPELINE TEST")
+    print(" DARVENAI - MANUAL PIPELINE TEST")
     print("=" * 70)
     print(f"File:      {input_path}")
     print(f"MIME:      {mime_type}")
