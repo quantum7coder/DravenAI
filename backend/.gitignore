@@ -1,0 +1,71 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env/
+env.bak/
+venv.bak/
+
+# Environment configurations & secrets
+.env
+.env.local
+.env.*.local
+*.env
+!/.env.example
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+lifedesk.db
+
+# File storage (ignore user uploaded documents but keep folder structure)
+storage/documents/*
+!storage/documents/.gitkeep
+
+# Testing & code quality
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+logs/
