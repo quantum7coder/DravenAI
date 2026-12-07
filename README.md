@@ -1,6 +1,6 @@
-# DarvenAI — Personal Chief-of-Staff Agent
+# DravenAI — Personal Chief-of-Staff Agent
 
-DarvenAI is a **local-first, privacy-focused personal chief-of-staff AI assistant** built for the **Homingo Hackathon**. It combines a conversational web UI, a FastAPI backend, an AI orchestration layer with 3-tier memory, local LLM inference via Ollama (`qwen2.5:1.5b`), document RAG, and live read-only Gmail integration with in-memory OCR scanning for scanned PDF attachments.
+DravenAI is a **local-first, privacy-focused personal chief-of-staff AI assistant** built for the **Homingo Hackathon**. It combines a conversational web UI, a FastAPI backend, an AI orchestration layer with 3-tier memory, local LLM inference via Ollama (`qwen2.5:1.5b`), document RAG, and live read-only Gmail integration with in-memory OCR scanning for scanned PDF attachments.
 
 > **"Trusted with real tasks. Careful with money. Careful with private data."**
 
@@ -154,7 +154,7 @@ cd frontend
 python -m http.server 3000
 ```
 
-Open **`http://127.0.0.1:3000`** in your browser to start chatting with DarvenAI.
+Open **`http://127.0.0.1:3000`** in your browser to start chatting with DravenAI.
 
 ### Connecting Gmail (Optional)
 1. Visit `http://127.0.0.1:8000/api/v1/agent/mail/auth-url` and open the returned `auth_url` in your browser.
